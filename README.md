@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/AkshatPrashar/leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/AkshatPrashar/leetcode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/AkshatPrashar/leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/AkshatPrashar/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0135-candy](https://github.com/AkshatPrashar/leetcode/tree/master/0135-candy) |
 | [0216-combination-sum-iii](https://github.com/AkshatPrashar/leetcode/tree/master/0216-combination-sum-iii) |
 | [0260-single-number-iii](https://github.com/AkshatPrashar/leetcode/tree/master/0260-single-number-iii) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/AkshatPrashar/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/AkshatPrashar/leetcode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/AkshatPrashar/leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/AkshatPrashar/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0131-palindrome-partitioning](https://github.com/AkshatPrashar/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0300-longest-increasing-subsequence](https://github.com/AkshatPrashar/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0338-counting-bits](https://github.com/AkshatPrashar/leetcode/tree/master/0338-counting-bits) |
