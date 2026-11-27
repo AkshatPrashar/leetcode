@@ -3,24 +3,22 @@ public:
     int minAddToMakeValid(string str) {
         
         int level=0;
-        int cnt=0,n=str.length();
+        int cnt=0;
 
-        for(int i=0;i<n;i++){
+        for(char x:str){
 
-            if(str[i]=='(') level++;
+            if(x=='(') level++;
             else level--;
 
             if(level<0){
 
-                cnt++;
-                level=0;
+                cnt++,level=0;
 
             }
 
         }
 
-        if(level==0) return cnt;
-        else return cnt+level;
+        return cnt+level;        
 
     }
 };
