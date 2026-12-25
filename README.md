@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/AkshatPrashar/leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/AkshatPrashar/leetcode/tree/master/0231-power-of-two) |
 | [0282-expression-add-operators](https://github.com/AkshatPrashar/leetcode/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/AkshatPrashar/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/AkshatPrashar/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/AkshatPrashar/leetcode/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AkshatPrashar/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -656,4 +657,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/AkshatPrashar/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AkshatPrashar/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
